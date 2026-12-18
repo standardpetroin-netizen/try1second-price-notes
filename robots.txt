@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://standardpetroin-netizen.github.io/try1second-price-notes/sitemap.xml
